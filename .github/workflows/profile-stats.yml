@@ -20,14 +20,14 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&hide_border=true&hide=contribs
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate streak card
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&theme=radical&hide_border=true
+          options: user=${{ github.repository_owner }}&theme=radical&hide_border=true&hide=contribs
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
