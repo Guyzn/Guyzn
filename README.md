@@ -36,6 +36,7 @@ Latest obsession: I run my whole customer archive in Obsidian — plain markdown
 
 | Project | Description |
 |---------|-------------|
+| [Pinta 简体中文汉化版](https://github.com/Guyzn/Pinta) | 专门汉化构建 for Intel Mac — 648/648 条完整中文化，开箱即用 DMG（[简介页](https://guyzn.github.io/Pinta/)） |
 | [ObsidianWork](https://github.com/Guyzn/obsidianwork) | Local workbench in real-time sync with your Obsidian vault — zero dependencies, mechanical-disk friendly, safe write-back |
 | [workbuddy-cua-mcp](https://github.com/Guyzn/workbuddy-cua-mcp) | MCP server for Intel Mac — screenshot, mouse/keyboard, window mgmt, Chrome CDP |
 | [WorkBuddy Dream Skin](https://github.com/Guyzn/workbuddy-dream-skin) | External theming tool for WorkBuddy desktop — local CDP injection, cross-platform |
